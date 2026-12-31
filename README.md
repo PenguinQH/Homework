@@ -1,7 +1,7 @@
 freetops里没写额外的东西
 //准备工程
 mode.h
-'''c
+```c
 #ifndef MODE_H
 #define MODE_H 
 #include<stdint.h>
@@ -17,9 +17,9 @@ mode.c
 volatile uint16_t host_angle = 90U;
 volatile uint16_t manual_angle = 90U;
 volatile uint8_t mode=MODE_SAFE;
-'''
+```
 //输入判断
-'''c
+```c
 #include "cmsis_os.h"
 #include "FreeRTOS.h"
 #include "task.h"
@@ -74,9 +74,9 @@ void StartInputTask(void *argument)
 	}
 		
 }
-'''
+```
 //led功能
-'''c
+```c
 #include "cmsis_os.h"
 #include "FreeRTOS.h"
 #include "task.h"
@@ -106,9 +106,9 @@ void StartLEDTask(void *argument)
 					vTaskDelay(20);
     }
 }
-'''
+```
 //舵机功能
-'''c
+```c
 #include "cmsis_os.h"
 #include "FreeRTOS.h"
 #include "task.h"
@@ -141,9 +141,9 @@ void StartServoTask(void *argument)
 	}
 	
 }
-'''
+```
 //串口
-'''c
+```c
 #include "CRCs.h"
 #include "cmsis_os.h"
 #include "mode.h"
@@ -190,4 +190,4 @@ void StartUARTTask(void *argument)
 	}
 	
 }
-'''
+```
